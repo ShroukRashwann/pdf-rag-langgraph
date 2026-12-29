@@ -1,0 +1,11 @@
+streamlit
+langgraph
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+pypdf
+tavily-python
+pytesseract
+pypdfium2
+pillow
+ipykernel
